@@ -404,14 +404,34 @@ footer {
     display: block;
   }
   
+  .landing {
+    justify-content: center;
+  }
+  
   .landing-content {
-    margin-left: 5%;
+    margin-left: 0;
+    margin-top: 10vh;
+    padding: 1rem;
+    text-align: center;
+    width: 100%;
+    max-width: 90vw;
+  }
+  
+  .landing-content h1 {
+    font-size: clamp(1.3rem, 5vw, 1.8rem);
+    white-space: nowrap;
+    margin-bottom: -0.1rem;
+  }
+  
+  .landing-content p {
+    font-size: clamp(0.85rem, 3.5vw, 1.1rem);
+    white-space: nowrap;
   }
   
   .side-view {
     flex-direction: column-reverse;
     padding: 2rem;
-    gap: 1.5rem;
+    gap: 0.75rem;
     text-align: center;
   }
   
